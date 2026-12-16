@@ -348,7 +348,7 @@ See <CONTRIBUTING.md> for details.
 
 ## License
 
-MIT License (c) 2025 JinnZ2 — see [LICENSE.md](LICENSE.md) for details.
+CC0 1.0 Universal — see [LICENSE.md](LICENSE.md) for details.
 
 -----
 
