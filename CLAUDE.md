@@ -61,7 +61,7 @@ This repository models the atmospheric effects of aluminum oxide (Al2O3) nanopar
 ├── Coupling-Physics.md             # Mathematical foundations for EM coupling physics
 ├── FAQ.md                          # Scientific FAQ addressing skepticism and methodology
 ├── EXECUTIVE_SUMMARY_STRATEGIC_RISK.md  # Policy-maker brief
-├── LICENSE.md                      # MIT License (JinnZ2, 2025)
+├── LICENSE.md                      # CC0 1.0 Universal (JinnZ2, 2025)
 └── legacy/                         # Superseded artefacts, kept verbatim for precedence
     ├── README.md                       # Precedence record: what was retired, when, why
     ├── Aluminum-loading.py             # Superseded by Accumulation-with-coupling.py (H-08)
