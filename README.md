@@ -20,10 +20,15 @@
 - ~730 satellites reenter annually (2024)
 - Projected: 8,400+ reentries/year as mega-constellations scale
 - **~17 metric tons** of aluminum oxide nanoparticles injected annually (2022, all reentries — Ferreira et al. 2024); **>360 t/yr** in a realised mega-constellation scenario
+
 - Over **20 elements** from spacecraft reentry now detectable in stratospheric aerosol, not aluminum alone (Murphy et al. 2023)
 - ~10% of stratospheric sulfuric acid particles >120 nm already contain spacecraft metals; projected to approach ~50%
 - Zero comprehensive monitoring of stratospheric accumulation
 - No regulatory framework for electromagnetic coupling effects
+
+NEWER WORK 2026-12-29: Maloney, Portmann, Ross & Rosenlof, "Investigating the Potential Atmospheric Accumulation and Radiative Impact of the Coming Increase in Satellite Reentry Frequency" · J. Geophys. Res. Atmospheres 130(6) e2024JD042442 · doi:10.1029/2024JD042442 · 2025-03-21 · SECTION (open-access full text at publisher; abstract, key points and results excerpts read)
+relation: EXTENDS-AVAILABLE · OBSERVED
+scope: Adds a dynamical channel beside the catalytic one above: a 10 Gg/yr alumina emission scenario accumulates a 20-40 Gg stratospheric burden poleward of 30°N/S between 10-30 km, produces ~1.5 K temperature anomalies at SH high latitudes, and reduces Southern Hemisphere polar-vortex wind speeds by ~10%, *weakening* the springtime ozone hole — a sign opposite to the catalytic ozone-destruction channel this README leads with. Scale note: 10 Gg/yr is 10,000 t/yr, below 27.8 times a >360 t/yr baseline: 10 Gg/yr = 10,000 t/yr, and 10,000 / >360 < 27.78 — an upper bound, not a value near 28; net TOA radiative forcing from that flux is reported between −9.62 and +1.87 mW/m² depending on reentry latitude and aerosol size distribution. The repo line above is kept as written; the two channels are recorded side by side, not reconciled.
 
 > **Correction.** Earlier revisions of this README gave **450 t/yr as a
 > present-day figure**. That was wrong by roughly 26× — it was the
